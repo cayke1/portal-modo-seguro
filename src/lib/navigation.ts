@@ -10,7 +10,7 @@ export const primaryNav: NavLink[] = [
 /** Agrupados em "Materiais" no header. */
 export const materialsNav: NavLink[] = [
   { href: '/cartilha', label: 'Cartilha', description: 'O resumo do curso em PDF' },
-  { href: '/live', label: 'Live', description: 'Gravação do encerramento' },
+  { href: '/fechamento', label: 'Encerramento', description: 'Vídeo de encerramento' },
   { href: '/perguntas', label: 'Perguntas', description: 'Dúvidas da comunidade' },
 ]
 

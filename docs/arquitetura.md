@@ -16,7 +16,7 @@ Prazo e tamanho da equipe (2 devs, ~5 semanas) mandam em toda decisão. Na dúvi
                  │   Vercel Web Analytics (sem cookies)                          │
                  └───────────────────────────────────────────────────────────────┘
         │
-        ├──▶ YouTube (não listado): microaulas e gravação da live
+        ├──▶ YouTube (não listado): microaulas e vídeo de encerramento
         └──▶ Google Forms: inscrição + diagnóstico, questionário final, dúvidas
 ```
 
@@ -60,7 +60,7 @@ src/
     checklist/page.tsx
     quiz/page.tsx
     cartilha/page.tsx
-    live/page.tsx
+    fechamento/page.tsx
     perguntas/page.tsx
     sobre/page.tsx
     api/quiz/route.ts
@@ -93,7 +93,7 @@ mdx-components.tsx      # mapeamento global de componentes MDX
 | `/checklist` | checklist interativo e imprimível | estática + componente cliente |
 | `/quiz` | quiz com resposta comentada | estática + componente cliente |
 | `/cartilha` | download do PDF | estática |
-| `/live` | gravação da live de encerramento | estática |
+| `/fechamento` | vídeo de encerramento (`content/fechamento.json`); `/live` redireciona para cá | estática |
 | `/perguntas` | perguntas da comunidade | estática |
 | `/sobre` | equipe, disciplina, aviso de privacidade | estática |
 | `POST /api/quiz` | grava tentativa anônima | Route Handler (Node) |

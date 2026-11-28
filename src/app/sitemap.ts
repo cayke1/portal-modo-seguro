@@ -8,7 +8,7 @@ const STATIC_ROUTES = [
   '/checklist',
   '/quiz',
   '/cartilha',
-  '/live',
+  '/fechamento',
   '/perguntas',
   '/sobre',
 ]

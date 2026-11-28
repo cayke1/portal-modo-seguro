@@ -6,7 +6,9 @@ import { ButtonLink } from '@/components/Button'
 import { Container } from '@/components/Container'
 import { EmptyState } from '@/components/EmptyState'
 import { PageHeader } from '@/components/PageHeader'
+import { SectionHeader } from '@/components/SectionHeader'
 import { listModulos } from '@/lib/modulos'
+import infograficos from '@content/infograficos.json'
 import styles from './page.module.css'
 
 export const metadata: Metadata = {
@@ -70,6 +72,43 @@ export default function CartilhaPage() {
             </EmptyState>
           )}
         </div>
+
+        <section className={styles.infos} aria-labelledby="infograficos">
+          <SectionHeader
+            id="infograficos"
+            eyebrow="Para compartilhar"
+            title="Infográficos"
+            description="Os cuidados mais importantes em uma imagem. Baixe e mande no WhatsApp ou poste nas redes."
+          />
+          <ul className={styles.infoGrid}>
+            {infograficos.itens.map((item) => (
+              <li key={item.arquivo} className={styles.infoCard}>
+                {/* eslint-disable-next-line @next/next/no-img-element -- PNG estático, baixado como está */}
+                <img
+                  src={item.arquivo}
+                  alt={item.alt}
+                  width={1080}
+                  height={1350}
+                  loading="lazy"
+                  className={styles.infoImage}
+                />
+                <div className={styles.infoBody}>
+                  <p className={styles.infoMeta}>{item.modulo}</p>
+                  <h3 className={styles.infoTitle}>{item.titulo}</h3>
+                  <ButtonLink
+                    href={item.arquivo}
+                    download
+                    iconStart={Download}
+                    variant="secondary"
+                    fullWidth
+                  >
+                    Baixar imagem
+                  </ButtonLink>
+                </div>
+              </li>
+            ))}
+          </ul>
+        </section>
       </Container>
     </>
   )

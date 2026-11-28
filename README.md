@@ -2,7 +2,7 @@
 
 Minicurso online e gratuito de segurança digital para estudantes. Projeto de extensão da disciplina **Prática Extensionista I (2026/2)**, curso de Ciência da Computação.
 
-O portal reúne os 5 módulos do minicurso (microaula + texto), o checklist de segurança, o quiz de fechamento, a cartilha em PDF, a gravação da live de encerramento e as perguntas da comunidade. Todo o conteúdo é público e não exige cadastro.
+O portal reúne os 5 módulos do minicurso (microaula + texto), o checklist de segurança, o quiz de fechamento, a cartilha em PDF, o vídeo de encerramento, os infográficos e as perguntas da comunidade. Todo o conteúdo é público e não exige cadastro.
 
 - **Produção:** https://modoseguro.cayke.dev
 - **Design system:** [docs/design-system.md](docs/design-system.md)
@@ -20,7 +20,7 @@ O portal reúne os 5 módulos do minicurso (microaula + texto), o checklist de s
 | 4 | Privacidade e dados pessoais |
 | 5 | O que fazer depois de um golpe |
 
-O curso é autoguiado: os cinco módulos ficam abertos desde a publicação. O fechamento reúne live de encerramento, quiz e questionário final.
+O curso é autoguiado: os cinco módulos ficam abertos desde a publicação. O fechamento reúne vídeo de encerramento, quiz e questionário final.
 
 ## Rodando localmente
 

@@ -1,0 +1,22 @@
+{
+  "itens": [
+    {
+      "arquivo": "/downloads/infograficos/3-sinais-de-golpe.png",
+      "titulo": "Todo golpe tem 3 sinais",
+      "modulo": "Módulo 1",
+      "alt": "Infográfico: Todo golpe tem 3 sinais. 1, alguém em quem você confia: banco, Correios, loja, gov.br ou um parente com número novo, com nome e logotipo copiados. 2, pressa ou medo: por exemplo, sua conta será bloqueada em 2 horas; a urgência serve para você agir antes de pensar. 3, um pedido: clicar num link, digitar senha, passar um código, fazer um Pix ou instalar um app. Na dúvida, confira por outro canal: ligue para o número que você já tinha ou abra o app oficial. Nunca passe códigos que chegam por SMS ou WhatsApp."
+    },
+    {
+      "arquivo": "/downloads/infograficos/proteja-suas-contas.png",
+      "titulo": "Duas travas para proteger suas contas",
+      "modulo": "Módulos 2 e 3",
+      "alt": "Infográfico: Duas travas para proteger suas contas. Trava 1, senha-frase: junte 4 ou 5 palavras sem relação entre si, como girafa-panela-chuva-violão-29; use uma senha por conta, o gerenciador do celular e comece pelo e-mail. Trava 2, verificação em duas etapas: mesmo com a senha, o golpista não entra. Da mais fraca à mais forte: código por SMS, melhor que nada; notificação no app, só aprove se foi você; app autenticador, recomendado; chave de acesso, com digital ou rosto. Pediram seu código? É golpe. No WhatsApp: Configurações, Conta, Confirmação em duas etapas."
+    },
+    {
+      "arquivo": "/downloads/infograficos/caiu-num-golpe.png",
+      "titulo": "Caiu num golpe? Aja rápido",
+      "modulo": "Módulo 5",
+      "alt": "Infográfico: Caiu num golpe? Aja rápido. 1, mandou dinheiro: avise o banco pelo app ou pelo número do verso do cartão e conteste o Pix no app; o MED pode bloquear e devolver o valor. 2, perdeu uma conta: recupere pelo fluxo oficial, troque a senha e ative a verificação em duas etapas. 3, passou dados pessoais: consulte o Registrato, do Banco Central, para ver contas no seu nome. 4, avise e registre: avise seus contatos, guarde prints e registre BO na delegacia virtual. Quanto antes você agir, maior a chance de recuperar."
+    }
+  ]
+}

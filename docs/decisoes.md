@@ -57,3 +57,6 @@ Desktop: Módulos, Checklist, Quiz, Materiais (Cartilha, Live, Perguntas) e bot�
 
 ### D18. Curso autoguiado, sem cronograma semanal (11/11/2026)
 O calendário de 4 semanas não cabia mais no prazo até a apresentação (14/11). Os 5 módulos passam a ser publicados de uma vez e o portal apresenta o curso como autoguiado ("no seu ritmo"). Removido o campo `semana` do `meta` dos módulos — a liberação continua pela flag `publicado` (D6). Substituída a comunicação de "semana X"/"4 semanas" na landing, `/modulos`, `/quiz`, `/live` e no 404; a seção "Cronograma" virou a trilha "Faça no seu ritmo".
+
+### D19. Vídeo de encerramento no lugar da live (28/11/2026)
+A live não aconteceu. O encerramento passa a ser um vídeo gravado, publicado em `/fechamento` (ID do YouTube em `content/fechamento.json`); `/live` redireciona para a nova rota. No menu, "Live" virou "Encerramento". Na mesma rodada, a página `/cartilha` ganhou três infográficos para compartilhar (`content/infograficos.json`, imagens em `public/downloads/infograficos/`), material previsto no plano de trabalho.
