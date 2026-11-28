@@ -45,10 +45,10 @@ const MATERIALS: DeckItem[] = [
     image: '/materiais/cartilha.jpg',
   },
   {
-    href: '/live',
+    href: '/fechamento',
     label: 'Encerramento',
-    title: 'Live de encerramento',
-    text: 'Uma conversa ao vivo para revisar tudo e tirar dúvidas. Fica gravada.',
+    title: 'Vídeo de encerramento',
+    text: 'Um vídeo curto para revisar os cinco módulos e fechar o curso.',
     image: '/materiais/live.jpg',
   },
   {
@@ -82,7 +82,7 @@ const STEPS = [
   },
   {
     title: 'Teste o que aprendeu',
-    text: 'No fim, tem quiz com resposta comentada, live de encerramento e questionário final.',
+    text: 'No fim, tem quiz com resposta comentada, vídeo de encerramento e questionário final.',
   },
 ]
 
@@ -270,7 +270,7 @@ export default function HomePage() {
                       <Link href="/quiz">Quiz</Link> com resposta comentada
                     </li>
                     <li>
-                      <Link href="/live">Live de encerramento</Link>
+                      <Link href="/fechamento">Vídeo de encerramento</Link>
                     </li>
                   </ul>
                 ),
