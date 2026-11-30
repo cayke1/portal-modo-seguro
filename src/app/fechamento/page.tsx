@@ -28,7 +28,11 @@ export default function FechamentoPage() {
       />
       <Container size="narrow">
         {isNonEmptyString(videoId) ? (
-          <VideoEmbed id={videoId} titulo="Vídeo de encerramento do Modo Seguro" />
+          <VideoEmbed
+            id={videoId}
+            titulo="Vídeo de encerramento do Modo Seguro"
+            rotulo="Assistir ao encerramento"
+          />
         ) : (
           <EmptyState icon={Clapperboard} title="O vídeo de encerramento chega em breve">
             Enquanto isso, dá para revisar tudo pelos materiais abaixo.

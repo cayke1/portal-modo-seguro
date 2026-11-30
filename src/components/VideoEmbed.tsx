@@ -7,10 +7,12 @@ import styles from './VideoEmbed.module.css'
 type VideoEmbedProps = {
   id: string
   titulo: string
+  /** Texto do botão de play. Padrão: "Assistir à microaula". */
+  rotulo?: string
 }
 
 /** Só carrega o player do YouTube depois do clique. Legendas ligadas por padrão. */
-export function VideoEmbed({ id, titulo }: VideoEmbedProps) {
+export function VideoEmbed({ id, titulo, rotulo = 'Assistir à microaula' }: VideoEmbedProps) {
   const [loaded, setLoaded] = useState(false)
 
   if (loaded) {
@@ -41,7 +43,7 @@ export function VideoEmbed({ id, titulo }: VideoEmbedProps) {
           <Play />
         </span>
         <span className={styles.label}>
-          Assistir à microaula<span className="sr-only">: {titulo}</span>
+          {rotulo}<span className="sr-only">: {titulo}</span>
         </span>
         <span className={styles.note}>Abre o player do YouTube, com legendas.</span>
       </button>

@@ -60,3 +60,6 @@ O calendário de 4 semanas não cabia mais no prazo até a apresentação (14/11
 
 ### D19. Vídeo de encerramento no lugar da live (28/11/2026)
 A live não aconteceu. O encerramento passa a ser um vídeo gravado, publicado em `/fechamento` (ID do YouTube em `content/fechamento.json`); `/live` redireciona para a nova rota. No menu, "Live" virou "Encerramento". Na mesma rodada, a página `/cartilha` ganhou três infográficos para compartilhar (`content/infograficos.json`, imagens em `public/downloads/infograficos/`), material previsto no plano de trabalho.
+
+### D20. Fontes servidas pelo portal (30/11/2026)
+O build na Vercel passou a falhar no `next/font/google` (Turbopack: "next/font/google queries have exactly one entry"), sem mudança no código. Space Grotesk, Inter e JetBrains Mono agora ficam em `src/fonts/` (woff2 variável, subconjunto latino) e entram por `next/font/local`. O build não depende mais da rede e o visual não muda.
